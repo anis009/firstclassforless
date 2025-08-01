@@ -1,0 +1,23 @@
+export const flightOffers = [
+    { id: 1, from: "New York", to: "London", clientName: "Alice", discount: 20, hoursAgo: 2 },
+    { id: 2, from: "San Francisco", to: "Tokyo", clientName: "Bob", discount: 15, hoursAgo: 3 },
+    { id: 3, from: "Berlin", to: "Paris", clientName: "Charlie", discount: 10, hoursAgo: 5 },
+    { id: 4, from: "Los Angeles", to: "Sydney", clientName: "Dana", discount: 25, hoursAgo: 1 },
+    { id: 5, from: "Chicago", to: "Miami", clientName: "Evan", discount: 5, hoursAgo: 4 },
+    { id: 6, from: "Toronto", to: "Vancouver", clientName: "Faith", discount: 30, hoursAgo: 6 },
+    { id: 7, from: "Dubai", to: "Istanbul", clientName: "George", discount: 18, hoursAgo: 7 },
+    { id: 8, from: "Singapore", to: "Bali", clientName: "Hannah", discount: 22, hoursAgo: 8 },
+    { id: 9, from: "Hong Kong", to: "Seoul", clientName: "Ian", discount: 12, hoursAgo: 9 },
+    { id: 10, from: "Amsterdam", to: "Rome", clientName: "Jade", discount: 14, hoursAgo: 10 },
+    { id: 11, from: "Cairo", to: "Athens", clientName: "Karl", discount: 16, hoursAgo: 11 },
+    { id: 12, from: "Madrid", to: "Lisbon", clientName: "Lena", discount: 20, hoursAgo: 12 },
+    { id: 13, from: "Bangkok", to: "Phuket", clientName: "Milo", discount: 18, hoursAgo: 13 },
+    { id: 14, from: "Oslo", to: "Copenhagen", clientName: "Nina", discount: 5, hoursAgo: 14 },
+    { id: 15, from: "Buenos Aires", to: "Santiago", clientName: "Omar", discount: 10, hoursAgo: 15 },
+    { id: 16, from: "Dallas", to: "Houston", clientName: "Pia", discount: 7, hoursAgo: 16 },
+    { id: 17, from: "Reykjavik", to: "Greenland", clientName: "Quinn", discount: 25, hoursAgo: 17 },
+    { id: 18, from: "Vienna", to: "Prague", clientName: "Rosa", discount: 13, hoursAgo: 18 },
+    { id: 19, from: "Wellington", to: "Auckland", clientName: "Steve", discount: 21, hoursAgo: 19 },
+    { id: 20, from: "Zurich", to: "Milan", clientName: "Tina", discount: 19, hoursAgo: 20 },
+  ];
+  

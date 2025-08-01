@@ -1,0 +1,7 @@
+.PhoneInputInput {
+	outline: none !important;
+}
+
+.form-input:focus {
+	border: 1px solid black;
+}
